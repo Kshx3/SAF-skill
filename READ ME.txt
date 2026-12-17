@@ -1,0 +1,2 @@
+this is NOT the SAF framework which has different frameworks compared to this SKILL. 
+This SKILL works in claude and if it works well, it will be scalled into SaaS like edpe
